@@ -1,0 +1,8 @@
+/target/
+/.venv/
+/.pytest_cache/
+/.ruff_cache/
+/smoke-output/
+__pycache__/
+*.so
+*.pyd

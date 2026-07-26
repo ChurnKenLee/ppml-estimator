@@ -1,0 +1,20 @@
+* text=auto
+
+*.json text eol=lf
+*.lock text eol=lf
+*.md text eol=lf
+*.nix text eol=lf
+*.py text eol=lf
+*.pyi text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.wgsl text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.whl binary
+*.gz binary

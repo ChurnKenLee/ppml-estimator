@@ -1,0 +1,46 @@
+[build-system]
+requires = ["maturin>=1.11,<2"]
+build-backend = "maturin"
+
+[project]
+name = "h2a-ppml"
+version = "0.3.0"
+description = "PyO3 bindings for sparse H-2A PPML and nonlinear ETWFE/QMLE"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "H-2A PPML contributors" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Rust",
+  "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+notebook = ["marimo>=0.17", "polars>=1.30"]
+
+[dependency-groups]
+dev = ["maturin>=1.11,<2", "pytest>=8.4", "ruff>=0.12"]
+
+[tool.maturin]
+manifest-path = "bindings/python/Cargo.toml"
+python-source = "python"
+module-name = "h2a_ppml._core"
+bindings = "pyo3"
+strip = true
+
+[tool.pytest.ini_options]
+testpaths = ["python/tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.uv]
+cache-keys = [
+  { file = "pyproject.toml" },
+  { file = "Cargo.toml" },
+  { file = "bindings/python/Cargo.toml" },
+  { file = "src/**/*.rs" },
+  { file = "bindings/python/src/**/*.rs" },
+]

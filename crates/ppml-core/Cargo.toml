@@ -1,0 +1,23 @@
+[package]
+name = "ppml-estimator"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Factorized elastic-net Poisson pseudo-maximum-likelihood core"
+include = ["Cargo.toml", "LICENSE", "src/**/*.rs"]
+
+[features]
+default = ["wgpu"]
+wgpu = ["dep:bytemuck", "dep:pollster", "dep:wgpu"]
+
+[dependencies]
+anyhow.workspace = true
+blake3.workspace = true
+bytemuck = { workspace = true, optional = true }
+pollster = { workspace = true, optional = true }
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+wgpu = { workspace = true, optional = true }

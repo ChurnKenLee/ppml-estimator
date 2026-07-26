@@ -1,0 +1,57 @@
+# Rebuildable local environments
+.agents/
+.codex/
+.direnv/
+.devenv/
+.venv/
+
+# Secrets (commit a sanitized .env.example when useful)
+.env
+.env.*
+!.env.example
+
+# Python build and editor artifacts
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.whl
+*.tar.gz
+final-dist/
+final-rebuilt/
+rebuilt/
+release-audit-*/
+sdist-check/
+wheelhouse*/
+
+# Marimo execution state
+**/__marimo__/
+
+# R session state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# renv keeps its project metadata and lockfile under version control. Its
+# libraries and staging directories are generated locally.
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Positron state
+.positron/
+
+# Lean build output
+.lake/
+
+# Rust build output
+target/

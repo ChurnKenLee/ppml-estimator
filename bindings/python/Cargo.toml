@@ -1,0 +1,19 @@
+[package]
+name = "ppml-estimator-python"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+include = ["Cargo.toml", "src/**/*.rs"]
+
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+anyhow.workspace = true
+ppml-estimator = { version = "0.1.0", path = "../../crates/ppml-core" }
+pyo3.workspace = true
+serde_json.workspace = true
